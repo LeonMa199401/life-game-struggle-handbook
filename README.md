@@ -1,5 +1,15 @@
 # 人生博弈斗争手册
 
+> **星星之火，可以燎原。** *A single spark can start a prairie fire.*
+>
+> **放弃幻想，准备斗争。** *Abandon illusions, prepare to struggle.*
+
+**唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
+
+🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+
+<!-- one-po-slogan -->
+
 **——个人对组织、平台与结构的合法博弈判据**
 
 > **本手册只讲法定程序：不教违法、不教暴力、不教胁迫；不提供个案代理，不承诺结果。**
