@@ -1,5 +1,15 @@
 # 人生博弈斗争手册
 
+> **星星之火，可以燎原。** *A single spark can start a prairie fire.*
+>
+> **放弃幻想，准备斗争。** *Abandon illusions, prepare to struggle.*
+
+**唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
+
+🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+
+<!-- one-po-slogan -->
+
 **——个人对组织、平台与结构的合法博弈判据**
 
 一个人被欠薪三个月，他知道「应该去仲裁」，但他不知道：第一步该做什么、哪些话不能说、函怎么写、时效还剩多久、对方到底怕什么、打完值不值得。
