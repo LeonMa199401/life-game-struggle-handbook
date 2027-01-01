@@ -7,7 +7,7 @@
 **唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
 
 🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
-📄 **PDF 版** → [life-game-struggle-handbook-v1.5.18.pdf](life-game-struggle-handbook-v1.5.18.pdf)（v1.5.18）
+📄 **PDF 版** → [life-game-struggle-handbook-v1.5.18.pdf](life-game-struggle-handbook-v1.5.18.pdf)（v1.5.18 快照；后续修订见 CHANGELOG，文字以 Markdown 最新版 v1.5.19 为准）
 
 <!-- one-po-slogan -->
 
@@ -40,7 +40,7 @@
 | **理论层** | 编九（解剖图）＋编十五（八把刀） | 为什么会这样，哪一部分可以撬动 |
 | **验证层** | 编十（法条判例）＋编十一（舆论案例） | 别人怎么打的、结果如何 |
 
-**核心数字**：判据 **164** 条 ｜ 文书模板 **16** 件 ｜ 决策树 6 棵 ｜ 判例 9 件 ｜ 舆论案例 19 件 ｜ 法条 **79** 组全部核验、🟡 归零（版本 1.5.18／文档 v3.19）
+**核心数字**：判据 **164** 条 ｜ 文书模板 **16** 件 ｜ 决策树 6 棵 ｜ 判例 9 件 ｜ 舆论案例 19 件 ｜ 法条 **79** 组全部核验、🟡 归零（版本 1.5.19／文档 v3.20）
 
 ---
 
