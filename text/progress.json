@@ -1,0 +1,14 @@
+{
+ "updated": "2027-01-02",
+ "course": "struggle_cn",
+ "total": 48,
+ "published": [
+  {
+   "id": "01",
+   "title": "序言 为什么要有这样一本手册",
+   "short_title": "序言 为什么要有这样一本手册",
+   "rel": "text/01-序言.md",
+   "date": "2027-01-02"
+  }
+ ]
+}
